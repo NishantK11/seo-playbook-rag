@@ -2,7 +2,7 @@
 
 > Ask SEO and GEO questions in plain English and get answers grounded in official documentation and your own team playbooks, with a citation for every claim.
 
-**Status:** 🚧 Building in public (started Dec 2026). This README is the design. Code is added as each roadmap item works.
+**Status:**  This README is the design. Code is added as each roadmap item works.
 
 ---
 
